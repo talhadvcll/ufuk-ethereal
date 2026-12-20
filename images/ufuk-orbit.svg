@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 900" role="img">
+  <rect width="640" height="900" fill="#222653"/>
+  <path d="M75 635C83 380 250 190 527 176" fill="none" stroke="#f17e73" stroke-width="3"/>
+  <path d="M125 735C165 450 330 275 590 260" fill="none" stroke="#e8bc5c" stroke-width="2"/>
+  <circle cx="345" cy="430" r="152" fill="#f17e73"/>
+  <circle cx="345" cy="430" r="112" fill="#222653"/>
+  <circle cx="345" cy="430" r="72" fill="#e8bc5c"/>
+  <circle cx="526" cy="176" r="14" fill="#e8bc5c"/>
+  <circle cx="125" cy="735" r="10" fill="#f17e73"/>
+  <path d="M0 820h640" stroke="#fff8ec" stroke-opacity=".2"/>
+  <text x="48" y="865" fill="#fff8ec" font-family="system-ui,sans-serif" font-size="16" letter-spacing="5">MERAKTAN YÖRÜNGEYE</text>
+</svg>
